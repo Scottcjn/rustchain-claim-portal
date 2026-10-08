@@ -242,7 +242,6 @@ If you're an operator of another consensus-critical repo: feel free to fork this
 - **Bounty severity tiers:** [feedback_bounty_severity_tiers](https://github.com/Scottcjn/Rustchain).
 - **Capability-test accommodation:** [feedback_bounty_capability_test_accommodation](https://github.com/Scottcjn/Rustchain) — for AI-augmented proposers whose response style differs from operator-recall style.
 - **Production drift transparency:** [Scottcjn/Rustchain#6626](https://github.com/Scottcjn/Rustchain/issues/6626) — sister policy doc about operational state.
-- **Rate-reduction schedule:** [Scottcjn/rustchain-bounties#12593](https://github.com/Scottcjn/rustchain-bounties/issues/12593) — sister policy doc about bounty economics.
 - **Foundation council bounty:** [Scottcjn/rustchain-bounties#12620](https://github.com/Scottcjn/rustchain-bounties/issues/12620).
 - **Constitution architecture (DRAFT):** [FOUNDATION_CONSTITUTION_ARCHITECTURE.md](./FOUNDATION_CONSTITUTION_ARCHITECTURE.md).
 

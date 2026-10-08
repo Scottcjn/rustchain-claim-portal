@@ -332,7 +332,7 @@ In addition to the bounty's section A-H, this architecture raises:
 
 3. **Hold-threshold continuous check:** how often does consensus re-verify continuous hold? Proposed: per-action check, since balances are queryable in O(1) per the existing balance schema.
 
-4. **Treasury cap:** what's the chain-enforced max single treasury transfer without council vote? Proposed: 1,000 RTC at $0.10 ref (~\$100). Halves at each rate-reduction milestone in line with [#12593](https://github.com/Scottcjn/rustchain-bounties/issues/12593).
+4. **Treasury cap:** what's the chain-enforced max single treasury transfer without council vote? Proposed: 1,000 RTC.
 
 5. **Protected wallets list:** which specific addresses go in `protected_treasury_wallets` from the BoTTube/Elyan Labs scope? Operator declares at chain-genesis-for-governance.
 
